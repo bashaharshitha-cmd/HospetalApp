@@ -1,18 +1,20 @@
 export const destinations = [
     {
-        id: "kerala",
-        name: "Kerala",
-        country: "India",
-        image: "https://images.unsplash.com/photo-1602216058766-bb1aa99c1742?w=800&q=80",
-        description: "Backwaters, houseboats, and lush green landscapes in God's Own Country.",
-        price: 24999,
-        category: "india",
+        
+  id: "kerala",
+  name: "Kerala",
+  country: "India",
+ image:" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZmo6Zq0gIThSzyCuD2bxIbYdLBJWP_7nxJt2f8APh-w&s=10",
+   discription: "Snow-capped peaks, pine forests, and charming hill stations await.",
+  price: 24999,
+  category: "india",
+
     },
     {
         id: "himachal",
         name: "Himachal Pradesh",
         country: "India",
-        image: "https://images.unsplash.com/photo-1626621341517-bbf3cffa913f?w=800&q=80",
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZmo6Zq0gIThSzyCuD2bxIbYdLBJWP_7nxJt2f8APh-w&s=10",
         description: "Snow-capped peaks, pine forests, and charming hill stations await.",
         price: 18999,
         category: "india",

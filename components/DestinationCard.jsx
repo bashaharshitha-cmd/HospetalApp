@@ -7,7 +7,7 @@ export default function DestinationCard({ destination }) {
     <article className="group overflow-hidden rounded-2xl bg-white shadow-md ring-1 ring-stone-200/60 transition hover:-translate-y-1 hover:shadow-xl">
       <div className="relative h-52 overflow-hidden">
         <Image
-        src="https://images.unsplash.com/photo-1602216058766-bb1aa99c1742?w=800&q=80"
+         src={destination.image}
           alt={destination.name}
           fill={true}
           className="object-cover transition duration-500 group-hover:scale-105"
