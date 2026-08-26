@@ -21,6 +21,7 @@ export default function Navbar() {
           <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-500 text-sm font-bold text-white">
             TU
           </span>
+
           <span className="font-display text-lg font-semibold text-white">
             Travel Unbounded
           </span>
@@ -41,8 +42,12 @@ export default function Navbar() {
               </Link>
             </li>
           ))}
+
           <li>
-            <Link href="/contact" className="btn-primary !py-2.5 !text-sm">
+            <Link
+              href="/contact"
+              className="btn-primary !py-2.5 !text-sm"
+            >
               Plan Your Trip
             </Link>
           </li>
@@ -54,11 +59,26 @@ export default function Navbar() {
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
         >
-          <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <svg
+            className="h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
             {open ? (
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M6 18L18 6M6 6l12 12"
+              />
             ) : (
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M4 6h16M4 12h16M4 18h16"
+              />
             )}
           </svg>
         </button>
@@ -82,6 +102,7 @@ export default function Navbar() {
                 </Link>
               </li>
             ))}
+
             <li>
               <Link
                 href="/contact"

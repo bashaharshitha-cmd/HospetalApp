@@ -1,24 +1,21 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Destination } from "@/types";
 import { formatPrice } from "@/data/destinations";
 
-interface DestinationCardProps {
-  destination: Destination;
-}
-
-export default function DestinationCard({ destination }: DestinationCardProps) {
+export default function DestinationCard({ destination }) {
   return (
     <article className="group overflow-hidden rounded-2xl bg-white shadow-md ring-1 ring-stone-200/60 transition hover:-translate-y-1 hover:shadow-xl">
       <div className="relative h-52 overflow-hidden">
         <Image
-          src={destination.image}
+        src="https://images.unsplash.com/photo-1602216058766-bb1aa99c1742?w=800&q=80"
           alt={destination.name}
-          fill
+          fill={true}
           className="object-cover transition duration-500 group-hover:scale-105"
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-stone-900/60 to-transparent" />
+
+        <div className="absolute inset-0 bg-gradient-to-t from-stone-900/60 to-transparent"></div>
+
         <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-stone-800">
           {destination.country}
         </span>
@@ -28,12 +25,15 @@ export default function DestinationCard({ destination }: DestinationCardProps) {
         <h3 className="font-display text-xl font-bold text-stone-900">
           {destination.name}
         </h3>
+
         <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-stone-600">
           {destination.description}
         </p>
+
         <p className="mt-4 text-sm font-semibold text-brand-700">
           Starting from {formatPrice(destination.price)}
         </p>
+
         <div className="mt-4 flex gap-2">
           <Link
             href={`/contact?destination=${destination.id}`}
